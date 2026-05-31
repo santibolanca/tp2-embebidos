@@ -34,7 +34,7 @@ BLUEPILL/
 │   ├── common/
 │   │   └── linker.ld
 │   └── libopencm3/
-└── tp2-embebidos-mariani/
+└── tp2-embebidos/
     ├── README.md
     ├── .gitignore
     ├── bin/
@@ -77,11 +77,11 @@ Notas:
 - `arm-none-eabi-gcc`, `arm-none-eabi-objcopy`, `arm-none-eabi-size` y `make`
   disponibles en el `PATH`.
 - `bluepill-libopencm3` ubicado como carpeta hermana de
-  `tp2-embebidos-mariani`, es decir:
+  `tp2-embebidos`, es decir:
 
 ```text
 ~/BLUEPILL/bluepill-libopencm3/
-~/BLUEPILL/tp2-embebidos-mariani/
+~/BLUEPILL/tp2-embebidos/
 ```
 
 - OpenOCD disponible en `/usr/bin/openocd`.
@@ -94,7 +94,7 @@ Notas:
 Desde la carpeta del proyecto:
 
 ```bash
-cd ~/BLUEPILL/tp2-embebidos-mariani/proyecto
+cd ~/BLUEPILL/tp2-embebidos/proyecto
 make clean
 make
 ```
@@ -111,7 +111,7 @@ El `Makefile` genera los artefactos en `../bin/`:
 Para guardar la salida completa del build dentro de la carpeta de evidencia:
 
 ```bash
-cd ~/BLUEPILL/tp2-embebidos-mariani/proyecto
+cd ~/BLUEPILL/tp2-embebidos/proyecto
 mkdir -p ../evidencia/build
 make 2>&1 | tee ../evidencia/build/build_completo.log
 ```
@@ -134,7 +134,7 @@ CPUTAPID = 0x2ba01477
 Para programar la Blue Pill:
 
 ```bash
-cd ~/BLUEPILL/tp2-embebidos-mariani/proyecto
+cd ~/BLUEPILL/tp2-embebidos/proyecto
 sudo make flash
 ```
 
